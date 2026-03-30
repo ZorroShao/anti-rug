@@ -92,8 +92,10 @@ UNI、AXS 等有实际业务的项目代币
 
 MIT License - 详见 [LICENSE](LICENSE) 文件
 
+## Maintainer
+Antalpha AI Team
+
 ## 致谢
 
 - 数据源：[GoPlus Security API](https://gopluslabs.io/)
 - 设计灵感：TokenUnlocks、RugDoc
-- Maintainer: Antalpha AI Team
